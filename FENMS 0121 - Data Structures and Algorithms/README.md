@@ -11,6 +11,7 @@
 |---|---|---|
 | [assignment-02](assignment-02) – Assignment 2 prep (weeks 3–5): coding with an in-browser C++ compiler, algorithm tracing, stacks & queues | [open](https://harkez12.github.io/ibu/FENMS%200121%20-%20Data%20Structures%20and%20Algorithms/assignment-02/assignment-2-prep.html) | [Assignment 2 (.zip)](https://github.com/HarkeZ12/ibu/releases/download/downloads/Data-Structures-and-Algorithms-Assignment-02.zip) |
 | [assignment-03](assignment-03) – Assignment 3 trainer (weeks 6–8): coding with an in-browser C++ compiler, tracing merge/quick/radix/counting sort, LMS practice questions 06–08 | [open](https://harkez12.github.io/ibu/FENMS%200121%20-%20Data%20Structures%20and%20Algorithms/assignment-03/assignment-3-trainer.html) | [Assignment 3 (.zip)](https://github.com/HarkeZ12/ibu/releases/download/downloads/Data-Structures-and-Algorithms-Assignment-03.zip) |
+| [assignment-04](assignment-04) – Assignment 4 trainer (weeks 9–11): coding with an in-browser C++ compiler, drawing binary heaps and BSTs (insert, poll, put, deletion), LMS practice questions 09.01 and week 10 | [open](https://harkez12.github.io/ibu/FENMS%200121%20-%20Data%20Structures%20and%20Algorithms/assignment-04/assignment-4-trainer.html) | [Assignment 4 (.zip)](https://github.com/HarkeZ12/ibu/releases/download/downloads/Data-Structures-and-Algorithms-Assignment-04.zip) |
 
 Open the pages on the website: https://harkez12.github.io/ibu/
 
